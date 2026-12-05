@@ -1,6 +1,6 @@
 # 安全策略
 
-Magpie 是一个静态站点：清单数据在 `data/`，构建与校验脚本在 `scripts/`，产物由 GitHub Pages 托管，不接收用户输入，也不存储服务端数据。因此安全问题主要出在构建链、CI 工作流和依赖供应链上，而不是运行时。
+Magpie Money 是一个静态金融清单站点：清单数据在 `data/`，构建与校验脚本在 `scripts/`，产物由 GitHub Pages 托管，不接收用户输入，也不存储服务端数据。因此安全问题主要出在构建链、CI 工作流、依赖供应链和条目链接上，而不是运行时。
 
 ## 支持范围
 
@@ -38,6 +38,7 @@ Magpie 是一个静态站点：清单数据在 `data/`，构建与校验脚本�
 - 依赖供应链：`package-lock.json` 完整性、GitHub Actions 以 SHA 固定的绕过
 - 站点产物注入：`scripts/lib/render.ts`、`src/integrations/site-postprocess.ts` 对清单数据的处理
 - 外链巡检（`scripts/check-links.ts`）读写越界之类的逻辑缺陷
+- 条目链接被替换成仿冒或钓鱼站点：金融清单的典型攻击面，官方入口以 `data/` 中登记的域名与 HTTPS 为准
 
 ## 不在范围
 
