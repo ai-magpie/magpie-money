@@ -1,0 +1,82 @@
+{
+  "id": "stocks",
+  "title": "股票与券商",
+  "description": "A 股与北交所开户、行情、公告披露与交易所服务。",
+  "items": [
+    {
+      "name": "东方财富",
+      "url": "https://www.eastmoney.com/",
+      "description": "行情、资讯、股吧与证券开户入口。"
+    },
+    {
+      "name": "同花顺",
+      "url": "https://www.10jqka.com.cn/",
+      "description": "行情终端与 iFinD，散户常用。"
+    },
+    {
+      "name": "雪球",
+      "url": "https://xueqiu.com/",
+      "description": "投资者社区，组合跟踪与基本面讨论。"
+    },
+    {
+      "name": "巨潮资讯",
+      "url": "https://www.cninfo.com.cn/",
+      "description": "上市公司公告与定期报告的法定披露平台。"
+    },
+    {
+      "name": "上海证券交易所",
+      "url": "https://www.sse.com.cn/",
+      "description": "主板与科创板，规则、公告与行情。"
+    },
+    {
+      "name": "深圳证券交易所",
+      "url": "https://www.szse.cn/",
+      "description": "主板与创业板，规则、公告与互动易。"
+    },
+    {
+      "name": "北京证券交易所",
+      "url": "https://www.bse.cn/",
+      "description": "创新型中小企业主阵地，上市与交易规则。"
+    },
+    {
+      "name": "中国证券登记结算公司",
+      "url": "https://www.chinaclear.cn/",
+      "description": "开户、登记、结算与投资者服务。"
+    },
+    {
+      "name": "中国证券业协会",
+      "url": "https://www.sac.net.cn/",
+      "description": "券商与从业人员信息查询、投资者保护。"
+    },
+    {
+      "name": "华泰证券",
+      "url": "https://www.htsc.com.cn/",
+      "description": "涨乐财富通，经纪与投顾服务。"
+    },
+    {
+      "name": "中信证券",
+      "url": "https://www.citics.com/",
+      "description": "头部券商，研究与机构业务。"
+    },
+    {
+      "name": "招商证券",
+      "url": "https://www.cmschina.com/",
+      "description": "经纪与财富管理。"
+    },
+    {
+      "name": "广发证券",
+      "url": "https://www.gf.com.cn/",
+      "description": "经纪、资管与研究。"
+    },
+    {
+      "name": "互动易",
+      "url": "https://irm.cninfo.com.cn/",
+      "description": "投资者与上市公司问答平台。"
+    },
+    {
+      "name": "中国上市公司协会",
+      "url": "https://www.capco.org.cn/",
+      "description": "上市公司自律组织与治理信息。"
+    }
+  ]
+}

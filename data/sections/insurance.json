@@ -1,0 +1,78 @@
+{
+  "id": "insurance",
+  "title": "保险",
+  "description": "保障型保险的产品查询、比价、保单与理赔服务。",
+  "intro": "先看条款与免责，再比价格；本类只做信息索引，不构成投保建议。",
+  "items": [
+    {
+      "name": "中国保险行业协会",
+      "url": "https://www.iachina.cn/",
+      "description": "行业产品信息、条款与理赔数据查询。"
+    },
+    {
+      "name": "慧择",
+      "url": "https://www.huize.com/",
+      "description": "互联网保险经纪，长期险比价与投保入口。"
+    },
+    {
+      "name": "深蓝保",
+      "url": "https://www.shenlanbao.com/",
+      "description": "保险测评与科普，条款拆解与产品对比见长。"
+    },
+    {
+      "name": "小雨伞",
+      "url": "https://www.xiaoyusan.com/",
+      "description": "互联网保险平台，定期寿险与重疾险产品。"
+    },
+    {
+      "name": "中国人寿",
+      "url": "https://www.e-chinalife.com/",
+      "description": "大型寿险公司，线下网点与个险队伍覆盖广。"
+    },
+    {
+      "name": "中国平安",
+      "url": "https://www.pingan.com/",
+      "description": "综合金融集团，寿险、车险与银行入口。"
+    },
+    {
+      "name": "中国太平洋保险",
+      "url": "https://www.cpic.com.cn/",
+      "description": "寿险与车险，网点与服务覆盖较全。"
+    },
+    {
+      "name": "新华保险",
+      "url": "https://www.newchinalife.com/",
+      "description": "寿险公司，重疾与年金产品线。"
+    },
+    {
+      "name": "泰康人寿",
+      "url": "https://www.taikanglife.com/",
+      "description": "寿险与养老社区，医养结合模式见长。"
+    },
+    {
+      "name": "中国人民保险",
+      "url": "https://www.picc.com.cn/",
+      "description": "财险龙头，车险、家财险与企业险。"
+    },
+    {
+      "name": "众安保险",
+      "url": "https://www.zhongan.com/",
+      "description": "互联网保险公司，百万医疗险与退货运费险。"
+    },
+    {
+      "name": "中国太平",
+      "url": "https://www.cntaiping.com/",
+      "description": "老牌保险集团，寿险、财险与养老。"
+    },
+    {
+      "name": "友邦保险",
+      "url": "https://www.aia.com.cn/",
+      "description": "外资寿险，重疾与高端医疗产品。"
+    },
+    {
+      "name": "中信保诚",
+      "url": "https://www.citic-prudential.com.cn/",
+      "description": "合资寿险，重疾、寿险与投连险。"
+    }
+  ]
+}

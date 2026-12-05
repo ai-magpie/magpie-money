@@ -1,0 +1,52 @@
+{
+  "id": "bookkeeping",
+  "title": "记账与规划",
+  "description": "手动与自动记账、预算、多账本与家庭财务规划方法。",
+  "items": [
+    {
+      "name": "随手记",
+      "url": "https://www.sui.com/",
+      "description": "老牌个人记账 App，多账本、多人共享与资产负债表。"
+    },
+    {
+      "name": "钱迹",
+      "url": "https://www.qianji.app/",
+      "description": "无广告的轻量记账 App，支持多平台同步。"
+    },
+    {
+      "name": "鲨鱼记账",
+      "url": "https://www.shayujizhang.com/",
+      "description": "简洁记账 App，适合记录日常流水。"
+    },
+    {
+      "name": "MoneyWiz",
+      "url": "https://www.moneywizapp.com/",
+      "description": "跨平台记账，多币种与预算，买断或订阅。"
+    },
+    {
+      "name": "Beancount",
+      "url": "https://beancount.github.io/",
+      "description": "纯文本复式记账，程序员友好，开源。"
+    },
+    {
+      "name": "GnuCash",
+      "url": "https://www.gnucash.org/",
+      "description": "开源桌面记账，复式记账与报表。"
+    },
+    {
+      "name": "挖财",
+      "url": "https://www.wacai.com/",
+      "description": "记账与理财社区，适合家庭账本。"
+    },
+    {
+      "name": "YNAB",
+      "url": "https://www.ynab.com/",
+      "description": "零基预算方法论，英文产品，适合外币收入者。"
+    },
+    {
+      "name": "Firefly III",
+      "url": "https://www.firefly-iii.org/",
+      "description": "开源自托管记账，注重隐私与数据自主。"
+    }
+  ]
+}

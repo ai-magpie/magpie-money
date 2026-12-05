@@ -1,0 +1,37 @@
+{
+  "id": "credit-report",
+  "title": "征信与信用",
+  "description": "个人征信、公共信用与企业风险查询；异议申诉与失信查询。",
+  "items": [
+    {
+      "name": "中国人民银行征信中心",
+      "url": "https://www.pbccrc.org.cn/",
+      "description": "个人信用报告查询、异议申诉的官方入口，每年 2 次免费。"
+    },
+    {
+      "name": "百行征信",
+      "url": "https://www.baihangcredit.com/",
+      "description": "市场化个人征信机构，覆盖非银借贷与信用记录。"
+    },
+    {
+      "name": "信用中国",
+      "url": "https://www.creditchina.gov.cn/",
+      "description": "公共信用信息公示，查行政处罚、失信与红黑名单。"
+    },
+    {
+      "name": "中国执行信息公开网",
+      "url": "https://zxgk.court.gov.cn/",
+      "description": "查失信被执行人、限制消费人员与执行案件。"
+    },
+    {
+      "name": "天眼查",
+      "url": "https://www.tianyancha.com/",
+      "description": "企业信息查询，含司法风险、股权结构与关联关系。"
+    },
+    {
+      "name": "企查查",
+      "url": "https://www.qcc.com/",
+      "description": "同类企业信息查询，适合查合作方、雇主与竞品背景。"
+    }
+  ]
+}

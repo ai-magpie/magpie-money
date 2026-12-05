@@ -1,0 +1,53 @@
+{
+  "id": "saving-bonds",
+  "title": "稳健理财",
+  "description": "存款、储蓄国债、债券与银行理财的查询与购买入口。",
+  "intro": "只收官方与持牌机构的查询、购买入口，不构成投资建议；风险等级以发行方披露为准。",
+  "items": [
+    {
+      "name": "中国理财网",
+      "url": "https://www.chinawealth.com.cn/",
+      "description": "银行理财与代销产品信息查询，监管指定披露平台。"
+    },
+    {
+      "name": "财政部",
+      "url": "https://www.mof.gov.cn/",
+      "description": "储蓄国债发行公告、承销团名单与国债收益率。"
+    },
+    {
+      "name": "中国债券信息网",
+      "url": "https://www.chinabond.com.cn/",
+      "description": "债券发行、托管与估值信息，中债登官方。"
+    },
+    {
+      "name": "上海清算所",
+      "url": "https://www.shclearing.com.cn/",
+      "description": "银行间市场清算与债券信息披露。"
+    },
+    {
+      "name": "中债估值中心",
+      "url": "https://yield.chinabond.com.cn/",
+      "description": "中债收益率曲线与估值，债基与理财定价参考。"
+    },
+    {
+      "name": "集思录",
+      "url": "https://www.jisilu.cn/",
+      "description": "低风险投资社区，可转债、国债逆回购与打新数据。"
+    },
+    {
+      "name": "银行间市场交易商协会",
+      "url": "https://www.nafmii.org.cn/",
+      "description": "债务融资工具注册与信息披露。"
+    },
+    {
+      "name": "上交所债券",
+      "url": "https://bond.sse.com.cn/",
+      "description": "交易所债券挂牌、公告与行情。"
+    },
+    {
+      "name": "深交所债券",
+      "url": "https://www.szse.cn/bond/",
+      "description": "交易所债券规则、公告与行情。"
+    }
+  ]
+}

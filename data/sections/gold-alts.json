@@ -1,0 +1,42 @@
+{
+  "id": "gold-alts",
+  "title": "黄金与另类",
+  "description": "积存金、实物金、黄金 ETF、REITs 与大宗商品入口。",
+  "items": [
+    {
+      "name": "上海黄金交易所",
+      "url": "https://www.sge.com.cn/",
+      "description": "黄金、白银现货与延期交收，国内金价基准。"
+    },
+    {
+      "name": "中国黄金协会",
+      "url": "https://www.cngold.org.cn/",
+      "description": "黄金行业数据、政策与消费趋势。"
+    },
+    {
+      "name": "中国金币",
+      "url": "https://www.chngc.net/",
+      "description": "熊猫金币等法定贵金属纪念币官方渠道。"
+    },
+    {
+      "name": "世界黄金协会",
+      "url": "https://www.gold.org/",
+      "description": "全球黄金需求、央行购金与市场研究。"
+    },
+    {
+      "name": "上交所 REITs",
+      "url": "https://www.sse.com.cn/reits/",
+      "description": "公募 REITs 项目信息、公告与行情。"
+    },
+    {
+      "name": "深交所 REITs",
+      "url": "https://reits.szse.cn/",
+      "description": "公募 REITs 规则、项目与信息披露。"
+    },
+    {
+      "name": "生意社",
+      "url": "https://www.100ppi.com/",
+      "description": "大宗商品价格与行情数据。"
+    }
+  ]
+}

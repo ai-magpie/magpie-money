@@ -1,0 +1,72 @@
+{
+  "id": "tools-data",
+  "title": "工具与数据",
+  "description": "利率测算、行情数据接口、量化平台与开源回测框架。",
+  "items": [
+    {
+      "name": "招商银行理财计算器",
+      "url": "https://www.cmbchina.com/cfweb/calculator/",
+      "description": "存款、贷款与理财收益测算，银行官方口径。"
+    },
+    {
+      "name": "安居客房贷计算器",
+      "url": "https://www.anjuke.com/calculator/",
+      "description": "商贷、公积金与组合贷月供测算。"
+    },
+    {
+      "name": "Tushare",
+      "url": "https://tushare.pro/",
+      "description": "A 股行情、财务与宏观数据接口，Python 生态。"
+    },
+    {
+      "name": "AkShare",
+      "url": "https://akshare.akfamily.xyz/",
+      "description": "开源金融数据接口库，覆盖股票、基金、期货与宏观。"
+    },
+    {
+      "name": "聚宽 JoinQuant",
+      "url": "https://www.joinquant.com/",
+      "description": "量化研究平台，回测、因子与实盘接口。"
+    },
+    {
+      "name": "米筐 RiceQuant",
+      "url": "https://www.ricequant.com/",
+      "description": "量化投研与回测平台，面向机构与个人。"
+    },
+    {
+      "name": "MyQuant",
+      "url": "https://www.myquant.cn/",
+      "description": "掘金量化终端，支持多语言策略开发。"
+    },
+    {
+      "name": "vn.py",
+      "url": "https://www.vnpy.com/",
+      "description": "开源量化交易框架，对接期货与证券柜台。"
+    },
+    {
+      "name": "Backtrader",
+      "url": "https://backtrader.com/",
+      "description": "Python 回测框架，文档与社区成熟。"
+    },
+    {
+      "name": "Qlib",
+      "url": "https://github.com/microsoft/qlib",
+      "description": "微软开源量化投研框架，因子与模型流水线。"
+    },
+    {
+      "name": "Wind",
+      "url": "https://www.wind.com.cn/",
+      "description": "机构级金融数据终端，覆盖股债汇商与宏观。"
+    },
+    {
+      "name": "同花顺 iFinD",
+      "url": "https://www.51ifind.com/",
+      "description": "机构数据终端，行情、财务与研报。"
+    },
+    {
+      "name": "东方财富 Choice",
+      "url": "https://choice.eastmoney.com/",
+      "description": "机构数据终端，行情与基本面数据。"
+    }
+  ]
+}

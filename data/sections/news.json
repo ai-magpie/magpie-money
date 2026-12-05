@@ -1,0 +1,67 @@
+{
+  "id": "news",
+  "title": "财经资讯",
+  "description": "财经媒体、快讯与深度报道，覆盖宏观、市场与产业。",
+  "items": [
+    {
+      "name": "华尔街见闻",
+      "url": "https://wallstreetcn.com/",
+      "description": "全球市场快讯与深度，宏观与交易视角。"
+    },
+    {
+      "name": "财新",
+      "url": "https://www.caixin.com/",
+      "description": "财经深度报道与调查，付费墙较多。"
+    },
+    {
+      "name": "第一财经",
+      "url": "https://www.yicai.com/",
+      "description": "电视、网站与 App 一体的财经媒体。"
+    },
+    {
+      "name": "界面新闻",
+      "url": "https://www.jiemian.com/",
+      "description": "商业与财经报道，偏产业与公司。"
+    },
+    {
+      "name": "证券时报",
+      "url": "https://www.stcn.com/",
+      "description": "资本市场报道，政策与公司新闻。"
+    },
+    {
+      "name": "中国证券报",
+      "url": "https://www.cs.com.cn/",
+      "description": "证监会指定披露媒体，市场与监管新闻。"
+    },
+    {
+      "name": "上海证券报",
+      "url": "https://www.cnstock.com/",
+      "description": "资本市场报道与数据。"
+    },
+    {
+      "name": "21世纪经济报道",
+      "url": "https://www.21jingji.com/",
+      "description": "宏观、金融与产业调查报道。"
+    },
+    {
+      "name": "财联社",
+      "url": "https://www.cls.cn/",
+      "description": "7×24 快讯，盘面异动与政策速递。"
+    },
+    {
+      "name": "新浪财经",
+      "url": "https://finance.sina.com.cn/",
+      "description": "综合财经门户，行情、新闻与专栏。"
+    },
+    {
+      "name": "每日经济新闻",
+      "url": "https://www.nbd.com.cn/",
+      "description": "财经新闻与公司报道。"
+    },
+    {
+      "name": "经济观察网",
+      "url": "https://www.eeo.com.cn/",
+      "description": "宏观、公司与产业观察。"
+    }
+  ]
+}

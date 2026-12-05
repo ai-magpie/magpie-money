@@ -33,8 +33,9 @@ test("渲染生成标记、目录、分类与工具", () => {
   assert.ok(md.includes(`# ${baseConfig.site.name}`), "README 标题应取 site.name");
   assert.match(md, /- \[工具\]\(#工具\)/);
   assert.ok(md.includes("- [A \\[beta\\]](https://example.com/a%28b%29) — 示例工具。"));
-  /* 维护信号：收录总数来自数据本身 */
-  assert.match(md, /收录 1 个工具/);
+  /* 维护信号：收录总数来自数据本身；措辞取真实配置，换文案不会让测试误报 */
+  const statsLine = baseConfig.messages["readme.stats"]!.replace("{count}", "1");
+  assert.ok(md.includes(statsLine));
   assert.match(md, /## 贡献/);
   assert.match(md, /## 许可/);
 });

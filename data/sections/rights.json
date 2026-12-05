@@ -1,0 +1,38 @@
+{
+  "id": "rights",
+  "title": "投诉与维权",
+  "description": "金融消费投诉、调解、诉讼与法律援助渠道。",
+  "items": [
+    {
+      "name": "中国裁判文书网",
+      "url": "https://wenshu.court.gov.cn/",
+      "description": "司法判决公开，查金融纠纷判例。"
+    },
+    {
+      "name": "人民法院在线服务",
+      "url": "https://ssfw.court.gov.cn/",
+      "description": "在线立案、调解与诉讼服务。"
+    },
+    {
+      "name": "12348 公共法律服务",
+      "url": "https://www.12348.gov.cn/",
+      "description": "法律咨询、援助与调解指引。"
+    },
+    {
+      "name": "全国12315平台",
+      "url": "https://www.12315.cn/",
+      "description": "消费投诉与举报，覆盖金融消费纠纷。"
+    },
+    {
+      "name": "黑猫投诉",
+      "url": "https://tousu.sina.com.cn/",
+      "description": "第三方投诉平台，可公开施压与追踪处理。"
+    },
+    {
+      "name": "中国消费者协会",
+      "url": "https://www.cca.org.cn/",
+      "description": "消费维权政策、比较试验与投诉指引。"
+    }
+  ],
+  "intro": "银行保险投诉 12378、证券期货 12386、支付结算 12363；先向机构投诉，再走监管、调解与司法渠道。"
+}

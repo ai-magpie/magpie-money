@@ -3,18 +3,18 @@
 
 @theme {
   --color-bg: #fbfbfc;
-  --color-accent: #0f766e;
+  --color-accent: #0b5f4a;
 }
 
 /* 显式深色；与下方系统偏好兜底逐条一致（theme.test.ts 断言两份声明相同） */
 [data-theme="dark"] {
   --color-bg: #0a0a0c;
-  --color-accent: #23ab9c;
+  --color-accent: #3fc7a0;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     --color-bg: #0a0a0c;
-    --color-accent: #23ab9c;
+    --color-accent: #3fc7a0;
   }
 }

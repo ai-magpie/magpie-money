@@ -1,0 +1,47 @@
+{
+  "id": "benefits",
+  "title": "社保公积金与养老",
+  "description": "社保医保、住房公积金、电子社保卡与养老账户入口。",
+  "items": [
+    {
+      "name": "国家医保服务平台",
+      "url": "https://fuwu.nhsa.gov.cn/",
+      "description": "医保电子凭证、异地就医备案与消费记录查询。"
+    },
+    {
+      "name": "国家社会保险公共服务平台",
+      "url": "https://si.12333.gov.cn/",
+      "description": "社保查询、养老金测算、转移接续与资格认证。"
+    },
+    {
+      "name": "掌上12333",
+      "url": "https://www.12333.gov.cn/",
+      "description": "人社政务服务，社保、就业与技能培训办理。"
+    },
+    {
+      "name": "住房和城乡建设部",
+      "url": "https://www.mohurd.gov.cn/",
+      "description": "住房公积金政策与全国公积金小程序入口。"
+    },
+    {
+      "name": "国家政务服务平台",
+      "url": "https://gjzwfw.www.gov.cn/",
+      "description": "跨部门政务入口，社保、医保、公积金一站办理。"
+    },
+    {
+      "name": "人力资源和社会保障部",
+      "url": "https://www.mohrss.gov.cn/",
+      "description": "社保、退休与个人养老金政策发布。"
+    },
+    {
+      "name": "国家医保局",
+      "url": "https://www.nhsa.gov.cn/",
+      "description": "医保药品目录、集采与异地就医政策。"
+    },
+    {
+      "name": "中国政府网",
+      "url": "https://www.gov.cn/",
+      "description": "国务院政策文件与民生服务入口。"
+    }
+  ]
+}

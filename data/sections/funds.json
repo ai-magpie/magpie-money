@@ -1,0 +1,92 @@
+{
+  "id": "funds",
+  "title": "基金与 ETF",
+  "description": "公募基金、指数与 ETF 的筛选、定投、估值与费率比较。",
+  "items": [
+    {
+      "name": "天天基金",
+      "url": "https://fund.eastmoney.com/",
+      "description": "基金净值、排行、费率与定投数据齐全，第三方平台里更新较快。"
+    },
+    {
+      "name": "蚂蚁财富",
+      "url": "https://www.antfortune.com/",
+      "description": "支付宝内的基金与理财入口，支持定投与组合。"
+    },
+    {
+      "name": "且慢",
+      "url": "https://qieman.com/",
+      "description": "长期投资平台，四笔钱规划与指数基金组合。"
+    },
+    {
+      "name": "有知有行",
+      "url": "https://youzhiyouxing.cn/",
+      "description": "投资知识与温度计、记账工具，强调长期主义。"
+    },
+    {
+      "name": "晨星中国",
+      "url": "https://www.morningstar.cn/",
+      "description": "基金评级与研究报告，看长期业绩与风险。"
+    },
+    {
+      "name": "中证指数",
+      "url": "https://www.csindex.com.cn/",
+      "description": "指数编制与估值数据，ETF 跟踪标的查询。"
+    },
+    {
+      "name": "中国证券投资基金业协会",
+      "url": "https://www.amac.org.cn/",
+      "description": "基金备案、从业人员与投资者教育。"
+    },
+    {
+      "name": "韭圈儿",
+      "url": "https://www.jiucaishuo.com/",
+      "description": "基金工具与社区，估值、回撤与组合分析。"
+    },
+    {
+      "name": "好买基金",
+      "url": "https://www.howbuy.com/",
+      "description": "第三方基金销售，基金筛选与投顾服务。"
+    },
+    {
+      "name": "私募排排网",
+      "url": "https://www.simuwang.com/",
+      "description": "私募基金数据与评级，合格投资者参考。"
+    },
+    {
+      "name": "雪球基金",
+      "url": "https://danjuanfunds.com/",
+      "description": "雪球旗下基金销售，指数组合与定投。"
+    },
+    {
+      "name": "华夏基金",
+      "url": "https://www.chinaamc.com/",
+      "description": "头部公募，指数与主动产品线齐全。"
+    },
+    {
+      "name": "易方达基金",
+      "url": "https://www.efunds.com.cn/",
+      "description": "头部公募，宽基指数与主动权益。"
+    },
+    {
+      "name": "广发基金",
+      "url": "https://www.gffunds.com.cn/",
+      "description": "公募基金，指数与主题产品。"
+    },
+    {
+      "name": "南方基金",
+      "url": "https://www.nffund.com/",
+      "description": "老牌公募，固收与指数产品线。"
+    },
+    {
+      "name": "嘉实基金",
+      "url": "https://www.jsfund.cn/",
+      "description": "老牌公募，主动权益与养老目标基金。"
+    },
+    {
+      "name": "天弘基金",
+      "url": "https://www.thfund.com.cn/",
+      "description": "余额宝管理人，指数与固收产品。"
+    }
+  ]
+}

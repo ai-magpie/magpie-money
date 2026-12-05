@@ -1,302 +1,393 @@
 <!-- 本文件由 scripts/build.ts 从 data/ 自动生成，请勿直接编辑；修改 data/ 后运行 `npm run build`。 -->
 
-# Magpie
+# Magpie Money
 
-> 一份人工精选的 AI 工具清单。
+> 一份覆盖金融、投资、理财与财经资讯的中文清单。
 
-**[在线浏览](https://ai-magpie.github.io/magpie/)**
+**[在线浏览](https://ai-magpie.github.io/magpie-money/)**
 
-大模型、Agent、视频、图像、语音、Agent Skills、MCP、RAG……按场景整理；每个工具一句话说清用途；官方链接定期检查，失效会替换或移除。
+从银行账户、支付征信到基金股票、保险房贷、财税与财经数据，按钱的流向整理的中文金融清单。
 
-收录 177 个工具 · 数据更新 2026-11-29
-
-**这是可复用的模板**：点「Use this template」创建仓库后，按 [TEMPLATE.md](TEMPLATE.md) 初始化站点。
+收录 216 个条目 · 数据更新 2026-12-05
 
 ## 目录
 
-- [大模型](#大模型)
-- [视频生成模型](#视频生成模型)
-- [图像生成模型](#图像生成模型)
-- [语音与音乐](#语音与音乐)
-- [3D 与数字人](#3d-与数字人)
-- [模型平台](#模型平台)
-- [本地模型与推理](#本地模型与推理)
-- [编程 Agent](#编程-agent)
-- [AI 编辑器](#ai-编辑器)
-- [Agent 开发框架](#agent-开发框架)
-- [Agent Skills](#agent-skills)
-- [MCP 生态](#mcp-生态)
-- [AI 搜索](#ai-搜索)
-- [知识库与 RAG](#知识库与-rag)
-- [办公与通用 Agent](#办公与通用-agent)
-- [学习资源](#学习资源)
-- [模型目录与榜单](#模型目录与榜单)
+- [银行与账户](#银行与账户)
+- [支付与钱包](#支付与钱包)
+- [征信与信用](#征信与信用)
+- [外汇与跨境汇款](#外汇与跨境汇款)
+- [信用卡与消费信贷](#信用卡与消费信贷)
+- [房贷与贷款](#房贷与贷款)
+- [保险](#保险)
+- [社保公积金与养老](#社保公积金与养老)
+- [税务与发票](#税务与发票)
+- [经营与财税](#经营与财税)
+- [稳健理财](#稳健理财)
+- [基金与 ETF](#基金与-etf)
+- [股票与券商](#股票与券商)
+- [期货与期权](#期货与期权)
+- [黄金与另类](#黄金与另类)
+- [跨境与海外配置](#跨境与海外配置)
+- [记账与规划](#记账与规划)
+- [工具与数据](#工具与数据)
+- [财经资讯](#财经资讯)
+- [研报与观点](#研报与观点)
+- [市场数据与监管](#市场数据与监管)
+- [学习与社区](#学习与社区)
+- [反诈与账户安全](#反诈与账户安全)
+- [投诉与维权](#投诉与维权)
 
-## 大模型
+## 银行与账户
 
-语言与多模态基座模型家族，按厂商收录官方入口，不追具体版本号。
+开户、账户管理与存款利率查询；银行 App 与民营银行入口。
 
-- [OpenAI GPT](https://platform.openai.com/docs/models) — 覆盖通用对话、推理与多模态的模型家族，API 与 ChatGPT 同源。
-- [Anthropic Claude](https://docs.anthropic.com/en/docs/about-claude/models/overview) — 长上下文与工具调用见长，在编程和长程 Agent 任务中使用广泛。
-- [Google Gemini](https://deepmind.google/models/gemini/) — 原生多模态模型家族，支持超长上下文与图像、音频、视频输入。
-- [Meta Llama](https://www.llama.com/models/) — 开源权重模型家族，社区微调与本地部署生态丰富。
-- [Mistral](https://docs.mistral.ai/models/) — 欧洲厂商，提供开源权重与商用模型，覆盖文本、代码与多模态。
-- [DeepSeek](https://api-docs.deepseek.com/) — 开源权重模型，分 Pro 与 Flash 两档，长上下文与代码能力突出。
-- [阿里 Qwen](https://qwen.ai/) — 多尺寸开源权重家族，兼有闭源旗舰，中英文与代码场景覆盖广。
-- [Moonshot Kimi](https://platform.moonshot.ai/docs) — 长上下文与 Agent 能力见长，提供 API 与办公场景产品。
-- [Z.ai GLM](https://docs.z.ai/) — 智谱的 GLM 家族，以开源权重和 Agent 场景为主，提供 API 服务。
-- [MiniMax](https://platform.minimax.cn/docs/guides/models-intro) — 文本、语音与视频多模态模型，提供面向开发者的 API。
-- [xAI Grok](https://docs.x.ai/developers/models) — 强调实时信息与推理的模型家族，提供 API 与消费级产品。
-- [ByteDance Seed](https://seed.bytedance.com/) — 字节跳动的模型品牌，豆包系列覆盖文本、图像与视频生成。
+- [招商银行](https://www.cmbchina.com/) — 股份制银行，App 体验与财富管理功能较完整，代销基金、保险与理财。
+- [中国工商银行](https://www.icbc.com.cn/) — 网点与 ATM 最多的大型国有银行，适合工资卡与日常结算。
+- [中国建设银行](https://www.ccb.com/) — 国有大行，手机银行与房贷、公积金业务常用。
+- [中国银行](https://www.boc.cn/) — 外汇与跨境业务见长，换汇、跨境汇款与外币账户常用。
+- [中国农业银行](https://www.abchina.com/) — 县域网点覆盖广，乡镇与农村地区存取方便。
+- [交通银行](https://www.bankcomm.com/) — 国有大行，信用卡与代发工资业务常见。
+- [中国邮政储蓄银行](https://www.psbc.com/) — 网点下沉到县乡，农村与老年用户覆盖好。
+- [中信银行](https://www.citicbank.com/) — 股份制银行，信用卡与对公业务较活跃。
+- [微众银行](https://www.webank.com/) — 互联网银行，微粒贷、活期+等产品入口，无实体网点。
+- [网商银行](https://www.mybank.cn/) — 蚂蚁旗下互联网银行，小微经营者与个体户常用。
 
-## 视频生成模型
+## 支付与钱包
 
-文生视频与图生视频模型，兼顾闭源产品与可自部署的开源权重。
+支付宝、微信支付、云闪付、数字人民币与商户收款工具。
 
-- [OpenAI Sora](https://openai.com/sora) — 面向镜头叙事与物理一致性的视频生成产品，支持原生音频与故事板。
-- [Google Veo](https://deepmind.google/models/veo/) — 原生音视频生成，强调镜头控制与画面一致性。
-- [快手 Kling](https://klingai.com/) — 支持较长时长、多模态参考与镜头控制，面向创作者。
-- [ByteDance Seedance](https://seed.bytedance.com/en/seedance) — 支持文、图、音、视频混合参考，强调运动与主体一致性。
-- [阿里 Wan](https://wan.video/) — 开源权重与托管服务并行，覆盖文生视频与图生视频。
-- [MiniMax Hailuo](https://hailuoai.video/) — 人物表演与镜头运动见长，提供网页端与 API。
-- [Runway](https://runwayml.com/) — 面向影视与广告的创作套件，含生成、编辑与后期工具。
-- [Luma Dream Machine](https://lumalabs.ai/dream-machine) — 快速迭代的视频生成产品，强调自然运镜与一致角色。
-- [Pika](https://pika.art/) — 轻量特效与短视频生成，适合社交媒体内容。
-- [Lightricks LTX](https://huggingface.co/Lightricks/LTX-Video) — 开源权重视频模型，产品站为 ltx.studio，支持较快生成与本地部署。
-- [腾讯 HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) — 开源权重视频生成模型，支持本地推理与二次开发。
-- [Genmo Mochi](https://github.com/genmoai/mochi) — 开源权重视频模型，适合研究与自部署实验。
+- [支付宝](https://www.alipay.com/) — 国民级支付与生活服务平台，账单、缴费、理财与信用服务入口。
+- [微信支付](https://pay.weixin.qq.com/) — 微信内的支付能力与商户接入，个人可在微信「服务」中使用。
+- [云闪付](https://www.95516.com/) — 中国银联官方 App，跨行账户管理、信用卡还款与公共交通。
+- [数字人民币](https://www.pbcdci.cn/) — 央行数字货币研究所，数字人民币 App 与试点信息公开。
+- [中国银联](https://cn.unionpay.com/) — 银行卡组织，境内外受理网络、用卡优惠与安全提示。
+- [财付通](https://www.tenpay.com/) — 微信支付背后的持牌支付机构，商户与开发者服务入口。
+- [京东支付](https://pay.jd.com/) — 京东生态支付，绑卡、白条还款与收银台接入。
+- [收钱吧](https://www.shouqianba.com/) — 面向小微商户的聚合收款工具，支持多种扫码方式。
+- [拉卡拉](https://www.lakala.com/) — 持牌第三方支付，POS 收单与商户经营工具。
 
-## 图像生成模型
+## 征信与信用
 
-文生图与图像编辑模型，覆盖闭源产品与开源权重的代表家族。
+个人征信、公共信用与企业风险查询；异议申诉与失信查询。
 
-- [Midjourney](https://www.midjourney.com/) — 以审美风格著称的文生图产品，支持参考图与风格控制。
-- [ChatGPT Images](https://platform.openai.com/docs/guides/image-generation) — OpenAI 的图像生成产品，API 侧以 GPT Image 提供，擅长文字渲染与指令遵循。
-- [Gemini Image](https://deepmind.google/models/gemini-image/) — Google 的 Gemini 图像模型，Nano Banana 系列以多轮编辑与角色一致性见长。
-- [ByteDance Seedream](https://seed.bytedance.com/en/seedream) — 字节跳动的图像生成模型，支持文字渲染、多图参考与批量生成。
-- [Recraft](https://www.recraft.ai/) — 面向品牌与矢量图形的生成工具，擅长图标、插画与一致风格。
-- [Ideogram](https://ideogram.ai/) — 以文字排版和海报生成为特色的图像模型。
-- [Adobe Firefly](https://www.adobe.com/products/firefly.html) — 集成在 Adobe 创意工具中的生成模型，强调商用授权与素材工作流。
-- [Krea](https://www.krea.ai/) — 面向创作者的实时生成与放大工具，支持风格参考与局部编辑。
-- [FLUX](https://bfl.ai/) — Black Forest Labs 的图像模型家族，开源权重与托管 API 并行。
-- [Stable Diffusion](https://stability.ai/) — Stability AI 的开源权重图像模型，社区微调与工具链成熟。
-- [Qwen-Image](https://github.com/QwenLM/Qwen-Image) — 阿里通义的开源图像模型，中文文字渲染与图像编辑见长。
-- [腾讯 HunyuanImage](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) — 腾讯的开源图像生成模型，支持中英文提示词与高质量出图。
+- [中国人民银行征信中心](https://www.pbccrc.org.cn/) — 个人信用报告查询、异议申诉的官方入口，每年 2 次免费。
+- [百行征信](https://www.baihangcredit.com/) — 市场化个人征信机构，覆盖非银借贷与信用记录。
+- [信用中国](https://www.creditchina.gov.cn/) — 公共信用信息公示，查行政处罚、失信与红黑名单。
+- [中国执行信息公开网](https://zxgk.court.gov.cn/) — 查失信被执行人、限制消费人员与执行案件。
+- [天眼查](https://www.tianyancha.com/) — 企业信息查询，含司法风险、股权结构与关联关系。
+- [企查查](https://www.qcc.com/) — 同类企业信息查询，适合查合作方、雇主与竞品背景。
 
-## 语音与音乐
+## 外汇与跨境汇款
 
-语音合成、语音识别与音乐生成模型，兼顾实时 API 与可自部署方案。
+换汇、跨境汇款、境外用卡与汇率牌价的官方入口。
 
-- [ElevenLabs](https://elevenlabs.io/) — 语音合成与克隆平台，支持多语言、情感控制与实时流式输出。
-- [Cartesia](https://cartesia.ai/) — 低延迟语音合成模型，面向实时对话与语音 Agent。
-- [Deepgram](https://deepgram.com/) — 语音识别与合成 API，主打低延迟与电话场景。
-- [Inworld TTS](https://inworld.ai/tts) — 面向游戏与角色对话的语音合成，强调情感与表演控制。
-- [MiniMax Audio](https://www.minimax.io/audio) — 语音合成与克隆服务，支持多语言与长文本。
-- [Fish Audio](https://fish.audio/) — 语音合成托管平台，底层开源权重为 fish-speech，支持声音克隆。
-- [OpenAI Audio](https://platform.openai.com/docs/guides/audio) — OpenAI 的音频接口总览，覆盖语音合成、转写与实时对话。
-- [Whisper](https://github.com/openai/whisper) — OpenAI 开源的语音识别模型，可本地部署与微调。
-- [Suno](https://suno.com/) — 文生音乐平台，可生成含人声与编曲的完整歌曲。
-- [Udio](https://www.udio.com/) — 文生音乐平台，强调编曲质量与分段续写。
-- [Stable Audio](https://stableaudio.com/) — Stability AI 的音频生成模型，支持音效与音乐片段。
-- [Lyria](https://deepmind.google/models/lyria/) — Google 的音乐生成模型家族，面向配乐与音效生成。
+- [国家外汇管理局](https://www.safe.gov.cn/) — 购汇额度、跨境资金流动与个人外汇业务政策。
+- [中国货币网](https://www.chinamoney.com.cn/) — 人民币汇率中间价、LPR 与银行间市场行情。
+- [中国银行外汇牌价](https://www.boc.cn/sourcedb/whpj/) — 各币种现汇现钞买卖价，换汇前先看这里。
+- [银联国际](https://www.unionpayintl.com/) — 境外用卡受理网络、汇率与跨境用卡服务。
+- [Visa](https://www.visa.cn/) — 境外支付网络，境外消费、取现与汇率参考。
+- [万事达卡](https://www.mastercard.com.cn/) — 境外支付网络，与 Visa 并列为境外用卡主通道。
+- [XE 汇率](https://www.xe.com/) — 多币种实时汇率换算参考，适合出行与跨境购物前估算。
 
-## 3D 与数字人
+## 信用卡与消费信贷
 
-从文本或图片生成 3D 资产，以及数字人视频两类工具；3D 侧含开源权重方案。
+各行信用卡、账单分期与持牌消费金融产品。
 
-- [Meshy](https://www.meshy.ai/) — 文本/图片生成 3D 模型，覆盖游戏资产与 3D 打印。
-- [Hyper3D Rodin](https://hyper3d.ai/) — 高质量 3D 资产生成，支持文本与图片输入。
-- [腾讯 Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) — 腾讯的开源 3D 生成模型，支持纹理与几何生成。
-- [TRELLIS](https://github.com/microsoft/TRELLIS.2) — 微软的开源 3D 生成模型，从图片重建带纹理的资产。
-- [Tripo](https://www.tripo3d.ai/) — 面向游戏与电商的 3D 资产生成，支持文本与图片输入。
-- [Stable Fast 3D](https://github.com/Stability-AI/stable-fast-3d) — Stability AI 的开源图生 3D 模型，强调生成速度。
-- [HeyGen](https://www.heygen.com/) — 数字人视频平台，支持形象克隆、口型同步与多语言配音。
-- [Synthesia](https://www.synthesia.io/) — 企业级数字人视频平台，主打培训与营销场景。
+- [招商银行信用卡](https://cc.cmbchina.com/) — 掌上生活 App，账单、分期、积分与餐饮优惠。
+- [中信银行信用卡](https://creditcard.ecitic.com/) — 中信信用卡官方，权益、分期与积分商城。
+- [广发银行信用卡](https://card.cgbchina.com.cn/) — 广发信用卡官方，活动、积分与分期服务。
+- [平安银行信用卡](https://creditcard.pingan.com/) — 平安信用卡官方，与平安口袋银行 App 打通。
+- [交通银行信用卡](https://creditcard.bankcomm.com/) — 交行信用卡官方，最红星期五等活动入口。
+- [招联金融](https://www.mucfc.com/) — 招行与联通合资的持牌消费金融，信用付与现金分期。
+- [马上消费金融](https://www.msxf.com/) — 持牌消费金融公司，安逸花等产品，注意综合年化利率。
+- [京东白条](https://baitiao.jd.com/) — 京东生态的信用支付，先消费后还款，支持分期。
 
-## 模型平台
+## 房贷与贷款
 
-托管 API、推理服务与云平台，按接入方式收录；此处只收平台与网关，模型本身见大模型分类。
+房贷计算、LPR、公积金贷款与消费贷利率参考。
 
-- [OpenRouter](https://openrouter.ai/) — 统一路由多家模型，按量计费，适合快速比较多模型效果。
-- [Together AI](https://www.together.ai/) — 托管开源模型与微调服务，提供兼容 OpenAI 的接口。
-- [Fireworks AI](https://fireworks.ai/) — 面向生产环境的推理服务，强调低延迟与模型微调。
-- [Groq](https://groq.com/) — 自研 LPU 推理硬件，主打低延迟的文本与语音模型服务。
-- [Cerebras](https://www.cerebras.ai/) — 晶圆级芯片推理，适合超高速生成场景。
-- [Baseten](https://www.baseten.co/) — 模型部署与推理平台，支持自定义模型与自动扩缩容。
-- [Replicate](https://replicate.com/) — 以社区模型为特色的托管推理，覆盖图像、视频与音频。
-- [fal.ai](https://fal.ai/) — 面向生成式媒体的推理平台，图像与视频模型接入快。
-- [DeepInfra](https://deepinfra.com/) — 按 token 计费的开源模型推理服务，价格透明。
-- [硅基流动 SiliconFlow](https://siliconflow.cn/) — 国内模型 API 平台，聚合开源与国产模型。
-- [Amazon Bedrock](https://aws.amazon.com/bedrock/) — AWS 的托管模型服务，统一接入多家厂商模型。
-- [Google Vertex AI](https://cloud.google.com/vertex-ai) — Google Cloud 的模型与 Agent 平台，托管 Gemini 等模型。
-- [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) — 微软的模型与 Agent 平台，托管 OpenAI 及第三方模型。
-- [Vercel AI Gateway](https://vercel.com/ai-gateway) — 统一网关，按请求路由多家模型并集中计费。
-- [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) — 边缘运行时上的模型推理，适合轻量、低延迟场景。
-- [火山方舟](https://www.volcengine.com/product/ark) — 字节跳动的模型服务平台，托管豆包与 Seed 系列。
-- [阿里百炼](https://www.aliyun.com/product/bailian) — 阿里云的模型与应用平台，托管通义与第三方模型。
-- [ModelScope 魔搭](https://modelscope.cn/) — 国内模型社区与托管平台，按在线推理平台属性归入此处；模型仓库浏览见模型目录分类。
+- [贷款市场报价利率（LPR）](https://www.chinamoney.com.cn/chinese/bkccpr/) — 每月 20 日发布的 LPR，房贷与经营贷的定价基准。
+- [链家](https://www.lianjia.com/) — 二手房交易平台，内置房贷计算器与税费估算。
+- [贝壳找房](https://www.ke.com/) — 房产交易平台，房贷计算与利率行情参考。
+- [房天下](https://www.fang.com/) — 房产门户，房贷计算器与购房政策资讯。
+- [安居客](https://www.anjuke.com/) — 房源与房贷计算工具，看房前先估算月供。
+- [中国银行业协会](https://www.china-cba.net/) — 银行业自律组织，贷款与信用卡业务规范。
+- [平安银行贷款](https://bank.pingan.com/) — 平安银行个人贷款与理财入口，新一贷等产品。
 
-## 本地模型与推理
+## 保险
 
-在自己的机器或集群上运行开源模型，兼顾隐私、成本与可控性。
+保障型保险的产品查询、比价、保单与理赔服务。
 
-- [Ollama](https://ollama.com) — 一条命令在本地运行开源模型，并提供常用 REST 接口。
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) — C/C++ 推理引擎，支持 GGUF 量化与多平台部署。
-- [vLLM](https://github.com/vllm-project/vllm) — 高吞吐推理与服务引擎，核心是 PagedAttention。
-- [SGLang](https://github.com/sgl-project/sglang) — 面向高并发服务的推理框架，提供 RadixAttention 等优化。
-- [LM Studio](https://lmstudio.ai) — 桌面端本地模型运行器，带图形界面与本地 API。
-- [llamafile](https://github.com/Mozilla-Ocho/llamafile) — 把模型与运行时打包成单个可执行文件，双击即可本地运行。
-- [Jan](https://jan.ai/) — 开源的桌面端本地 AI 客户端，兼容 OpenAI 接口并支持离线运行。
-- [KoboldCpp](https://github.com/LostRuins/koboldcpp) — 基于 llama.cpp 的单文件推理前端，面向写作与互动场景。
-- [ExLlamaV3](https://github.com/turboderp-org/exllamav3) — 面向消费级 GPU 的快速推理引擎，前代 ExLlamaV2 生态成熟。
-- [MLX](https://github.com/ml-explore/mlx) — Apple 为自家芯片设计的数组框架，支持本地训练与推理。
+先看条款与免责，再比价格；本类只做信息索引，不构成投保建议。
 
-## 编程 Agent
+- [中国保险行业协会](https://www.iachina.cn/) — 行业产品信息、条款与理赔数据查询。
+- [慧择](https://www.huize.com/) — 互联网保险经纪，长期险比价与投保入口。
+- [深蓝保](https://www.shenlanbao.com/) — 保险测评与科普，条款拆解与产品对比见长。
+- [小雨伞](https://www.xiaoyusan.com/) — 互联网保险平台，定期寿险与重疾险产品。
+- [中国人寿](https://www.e-chinalife.com/) — 大型寿险公司，线下网点与个险队伍覆盖广。
+- [中国平安](https://www.pingan.com/) — 综合金融集团，寿险、车险与银行入口。
+- [中国太平洋保险](https://www.cpic.com.cn/) — 寿险与车险，网点与服务覆盖较全。
+- [新华保险](https://www.newchinalife.com/) — 寿险公司，重疾与年金产品线。
+- [泰康人寿](https://www.taikanglife.com/) — 寿险与养老社区，医养结合模式见长。
+- [中国人民保险](https://www.picc.com.cn/) — 财险龙头，车险、家财险与企业险。
+- [众安保险](https://www.zhongan.com/) — 互联网保险公司，百万医疗险与退货运费险。
+- [中国太平](https://www.cntaiping.com/) — 老牌保险集团，寿险、财险与养老。
+- [友邦保险](https://www.aia.com.cn/) — 外资寿险，重疾与高端医疗产品。
+- [中信保诚](https://www.citic-prudential.com.cn/) — 合资寿险，重疾、寿险与投连险。
 
-终端与编辑器里的自主编程代理；IDE 插件按 Agent 能力归入，完整编辑器见 AI 编辑器分类。
+## 社保公积金与养老
 
-- [Claude Code](https://claude.com/product/claude-code) — Anthropic 的终端编程代理，可读取仓库、执行命令并修改代码。
-- [OpenAI Codex CLI](https://github.com/openai/codex) — OpenAI 的开源终端编码代理，支持沙箱执行与审批。
-- [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek 的 Agent harness，支持 Skills、MCP、子 Agent 与插件。
-- [Aider](https://aider.chat) — 在终端里与 LLM 结对编程，自动生成并提交 Git 变更。
-- [OpenHands](https://github.com/All-Hands-AI/OpenHands) — 开源自主编程 Agent，可在沙箱中执行多步开发任务。
-- [Goose](https://github.com/block/goose) — Block 开源的本地 Agent，支持扩展与多模型接入。
-- [opencode](https://github.com/sst/opencode) — 开源的终端编程 Agent，提供 TUI 与多模型切换。
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) — Google 的终端 Agent，可调用 Gemini 并执行本地操作。
-- [Qwen Code](https://github.com/QwenLM/qwen-code) — 阿里开源的终端编程 Agent，适配 Qwen 系列模型。
-- [Cline](https://cline.bot) — VS Code 内的自主编程 Agent，可规划并执行多步任务。
-- [Amp](https://ampcode.com/) — Sourcegraph 推出的编程 Agent，强调代码库级理解。
-- [Crush](https://github.com/charmbracelet/crush) — Charm 的终端编程 Agent，界面与交互体验见长。
+社保医保、住房公积金、电子社保卡与养老账户入口。
 
-## AI 编辑器
+- [国家医保服务平台](https://fuwu.nhsa.gov.cn/) — 医保电子凭证、异地就医备案与消费记录查询。
+- [国家社会保险公共服务平台](https://si.12333.gov.cn/) — 社保查询、养老金测算、转移接续与资格认证。
+- [掌上12333](https://www.12333.gov.cn/) — 人社政务服务，社保、就业与技能培训办理。
+- [住房和城乡建设部](https://www.mohurd.gov.cn/) — 住房公积金政策与全国公积金小程序入口。
+- [国家政务服务平台](https://gjzwfw.www.gov.cn/) — 跨部门政务入口，社保、医保、公积金一站办理。
+- [人力资源和社会保障部](https://www.mohrss.gov.cn/) — 社保、退休与个人养老金政策发布。
+- [国家医保局](https://www.nhsa.gov.cn/) — 医保药品目录、集采与异地就医政策。
+- [中国政府网](https://www.gov.cn/) — 国务院政策文件与民生服务入口。
 
-把 AI 内置到编辑器与 IDE 的产品，强调补全、对话与跨文件编辑。
+## 税务与发票
 
-- [Cursor](https://cursor.com) — AI 优先的代码编辑器，支持跨文件编辑与 Agent 模式。
-- [Windsurf](https://windsurf.com/) — 内置 Agent 的编辑器，强调上下文感知与多步任务。
-- [GitHub Copilot](https://github.com/features/copilot) — GitHub 的 AI 编程助手，覆盖补全、对话与代码审查。
-- [Continue](https://continue.dev) — 开源 IDE 编程助手，可接入自有模型或本地模型。
-- [Zed](https://zed.dev/) — 高性能协作编辑器，内置 AI 补全与 Agent 面板。
-- [Trae](https://www.trae.ai/) — 字节跳动的 AI IDE，提供中文场景与 Agent 模式。
-- [Kiro](https://kiro.dev/) — AWS 的 AI IDE，以规格驱动开发与任务拆解为特色。
-- [JetBrains AI](https://www.jetbrains.com/ai/) — JetBrains 系 IDE 内置的 AI 能力总览，含 AI Assistant 与 Junie 编程 Agent。
+个税申报、专项附加扣除与发票查验的官方入口。
 
-## Agent 开发框架
+- [国家税务总局](https://www.chinatax.gov.cn/) — 税收政策、办税指南与 12366 入口。
+- [个人所得税专题](https://www.chinatax.gov.cn/chinatax/n810219/n810744/index.html) — 个税改革、年度汇算与专项附加扣除政策。
+- [12366 纳税服务平台](https://12366.chinatax.gov.cn/) — 在线咨询、办税指引与热点问题。
+- [发票查验平台](https://inv-veri.chinatax.gov.cn/) — 增值税发票真伪查验，报销前先查。
+- [税收法规库](https://fgk.chinatax.gov.cn/) — 税收法规全文检索，查条款原文。
+- [中国税务报](https://www.ctaxnews.net.cn/) — 财税新闻与政策解读。
+- [中国注册税务师协会](https://www.cctaa.cn/) — 税务师行业信息与涉税服务规范。
 
-构建、编排与部署 Agent 的库与运行时；检索/提示优化类边界工具的收录口径见各自描述。
+## 经营与财税
 
-- [LangGraph](https://github.com/langchain-ai/langgraph) — 以图结构编排有状态 Agent，支持持久化与人工介入。
-- [CrewAI](https://github.com/crewAIInc/crewAI) — 面向多 Agent 协作的框架，用角色与任务描述工作流。
-- [AutoGen](https://github.com/microsoft/autogen) — 微软的多 Agent 对话框架，用于构建可协作的智能体系统。
-- [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) — 微软的 Agent 开发框架，覆盖 .NET 与 Python，支持多 Agent 工作流。
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) — 轻量多 Agent 框架，提供任务交接、护栏与追踪。
-- [Google ADK](https://github.com/google/adk-python) — Google 的 Agent 开发套件，支持工具、多 Agent 与部署。
-- [AWS Strands](https://github.com/strands-agents/sdk-python) — AWS 的模型驱动 Agent SDK，强调工具调用与多 Agent。
-- [PydanticAI](https://ai.pydantic.dev) — Pydantic 团队的类型安全 Agent 框架，强调结构化输出。
-- [smolagents](https://github.com/huggingface/smolagents) — Hugging Face 的轻量框架，以代码执行作为 Agent 动作。
-- [LlamaIndex](https://github.com/run-llama/llama_index) — 面向私有数据的 LLM 应用框架，按 Agent 能力（工具调用、记忆）收录；检索内核详见知识库分类。
-- [Mastra](https://mastra.ai/) — TypeScript 优先的 Agent 框架，内置工作流、记忆与评测。
-- [DSPy](https://dspy.ai/) — 用声明式程序优化提示与流程，按「可评测 Agent 管线」口径收录；提示词优化本身属学习方法。
+个体工商户与小微企业的开票、记账、年报工具。
 
-## Agent Skills
+- [金蝶精斗云](https://www.jdy.com/) — 小微企业云记账、进销存与报表。
+- [用友畅捷通](https://www.chanjet.com/) — 小微财务软件与代账工具，好会计等产品。
+- [诺诺发票](https://www.nuonuo.com/) — 电子发票开具、查验与报销管理。
+- [百望云](https://www.baiwang.com/) — 电子发票与财税数字化服务。
+- [航天信息](https://www.aisino.com/) — 税控服务商，开票软件与服务机构查询。
+- [国家企业信用信息公示系统](https://www.gsxt.gov.cn/) — 企业年报、工商登记与经营异常信息。
+- [慧算账](https://www.huisuanzhang.com/) — 互联网代理记账与工商注册服务。
 
-把可复用能力封装成 SKILL.md 的规范、注册表与合集；不逐个收录技能包。
+## 稳健理财
 
-- [Agent Skills 规范](https://agentskills.io/specification) — SKILL.md 的字段、目录结构与加载规则，跨工具通用的能力封装格式。
-- [anthropics/skills](https://github.com/anthropics/skills) — Anthropic 官方技能示例与 skill-creator，可作为编写模板。
-- [Claude Code Skills 文档](https://code.claude.com/docs/en/skills) — Claude Code 中技能的位置、发现机制与调用方式。
-- [skills.sh](https://skills.sh/) — Vercel 维护的技能注册表与安装 CLI，可浏览和分发技能。
-- [awesome-claude-skills](https://github.com/Chat2AnyLLM/awesome-claude-skills) — 社区维护的技能索引，按来源仓库汇总可发现的 SKILL.md。
-- [obra/superpowers](https://github.com/obra/superpowers) — 面向工程流程的技能合集，覆盖规划、调试与协作。
-- [DSH Skills](https://github.com/deepseek-ai/deepseek-harness/blob/HEAD/docs/subsystems/skills.zh.md) — DSH 的技能子系统文档，说明技能发现、加载与调用方式。
+存款、储蓄国债、债券与银行理财的查询与购买入口。
 
-## MCP 生态
+只收官方与持牌机构的查询、购买入口，不构成投资建议；风险等级以发行方披露为准。
 
-Model Context Protocol 的规范、注册表、目录与开发工具；不逐个收录 Server。
+- [中国理财网](https://www.chinawealth.com.cn/) — 银行理财与代销产品信息查询，监管指定披露平台。
+- [财政部](https://www.mof.gov.cn/) — 储蓄国债发行公告、承销团名单与国债收益率。
+- [中国债券信息网](https://www.chinabond.com.cn/) — 债券发行、托管与估值信息，中债登官方。
+- [上海清算所](https://www.shclearing.com.cn/) — 银行间市场清算与债券信息披露。
+- [中债估值中心](https://yield.chinabond.com.cn/) — 中债收益率曲线与估值，债基与理财定价参考。
+- [集思录](https://www.jisilu.cn/) — 低风险投资社区，可转债、国债逆回购与打新数据。
+- [银行间市场交易商协会](https://www.nafmii.org.cn/) — 债务融资工具注册与信息披露。
+- [上交所债券](https://bond.sse.com.cn/) — 交易所债券挂牌、公告与行情。
+- [深交所债券](https://www.szse.cn/bond/) — 交易所债券规则、公告与行情。
 
-- [MCP 官方文档](https://modelcontextprotocol.io/) — 协议规范、SDK 与接入指南的入口。
-- [MCP Registry](https://registry.modelcontextprotocol.io/) — 官方 Server 注册表，可按命名空间检索与发布。
-- [Smithery](https://smithery.ai/) — MCP Server 目录与托管服务，支持一键接入客户端。
-- [mcp.so](https://mcp.so/) — 社区维护的 MCP Server 索引，按场景与客户端筛选。
-- [Glama MCP](https://glama.ai/mcp/servers) — 可检索并对比 MCP Server 的目录，提供接入信息。
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — 社区精选 Server 列表，按语言与用途分类。
-- [FastMCP](https://github.com/jlowin/fastmcp) — 用 Python 快速编写 MCP Server 的框架。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) — 调试 MCP Server 的官方工具，可查看工具与消息。
-- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — 官方 TypeScript SDK，用于实现 Server 与 Client。
-- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — 官方 Python SDK，与社区项目 FastMCP 2.x 同源，用于实现 Server 与 Client。
+## 基金与 ETF
 
-## AI 搜索
+公募基金、指数与 ETF 的筛选、定投、估值与费率比较。
 
-面向 AI 的搜索与抓取 API，以及带引用的答案引擎；MCP 型检索与付费门槛见各自描述。
+- [天天基金](https://fund.eastmoney.com/) — 基金净值、排行、费率与定投数据齐全，第三方平台里更新较快。
+- [蚂蚁财富](https://www.antfortune.com/) — 支付宝内的基金与理财入口，支持定投与组合。
+- [且慢](https://qieman.com/) — 长期投资平台，四笔钱规划与指数基金组合。
+- [有知有行](https://youzhiyouxing.cn/) — 投资知识与温度计、记账工具，强调长期主义。
+- [晨星中国](https://www.morningstar.cn/) — 基金评级与研究报告，看长期业绩与风险。
+- [中证指数](https://www.csindex.com.cn/) — 指数编制与估值数据，ETF 跟踪标的查询。
+- [中国证券投资基金业协会](https://www.amac.org.cn/) — 基金备案、从业人员与投资者教育。
+- [韭圈儿](https://www.jiucaishuo.com/) — 基金工具与社区，估值、回撤与组合分析。
+- [好买基金](https://www.howbuy.com/) — 第三方基金销售，基金筛选与投顾服务。
+- [私募排排网](https://www.simuwang.com/) — 私募基金数据与评级，合格投资者参考。
+- [雪球基金](https://danjuanfunds.com/) — 雪球旗下基金销售，指数组合与定投。
+- [华夏基金](https://www.chinaamc.com/) — 头部公募，指数与主动产品线齐全。
+- [易方达基金](https://www.efunds.com.cn/) — 头部公募，宽基指数与主动权益。
+- [广发基金](https://www.gffunds.com.cn/) — 公募基金，指数与主题产品。
+- [南方基金](https://www.nffund.com/) — 老牌公募，固收与指数产品线。
+- [嘉实基金](https://www.jsfund.cn/) — 老牌公募，主动权益与养老目标基金。
+- [天弘基金](https://www.thfund.com.cn/) — 余额宝管理人，指数与固收产品。
 
-- [Perplexity](https://www.perplexity.ai/) — 带引用的 AI 搜索与答案引擎，提供消费级产品与 API。
-- [Exa](https://exa.ai/) — 面向 AI 的语义搜索 API，支持按内容与链接检索。
-- [Tavily](https://tavily.com/) — 为 Agent 设计的搜索 API，返回可直接使用的结果摘要。
-- [Brave Search API](https://brave.com/search/api/) — 独立索引的搜索 API，适合替代通用搜索引擎接口。
-- [Jina AI](https://jina.ai/) — 网页读取、搜索与向量化工具，常用于 RAG 数据准备。
-- [Firecrawl](https://www.firecrawl.dev/) — 抓取网页并转换为 Markdown 的 API，适合喂给 LLM。
-- [Kagi](https://kagi.com/) — 付费无广告搜索引擎，提供 API 与可定制结果。
-- [Context7](https://context7.com/) — 为编程助手提供最新文档与代码示例的检索服务，可经 MCP Server 接入。
+## 股票与券商
 
-## 知识库与 RAG
+A 股与北交所开户、行情、公告披露与交易所服务。
 
-搭建知识库与 RAG 的工具链，从文档解析到检索与编排。
+- [东方财富](https://www.eastmoney.com/) — 行情、资讯、股吧与证券开户入口。
+- [同花顺](https://www.10jqka.com.cn/) — 行情终端与 iFinD，散户常用。
+- [雪球](https://xueqiu.com/) — 投资者社区，组合跟踪与基本面讨论。
+- [巨潮资讯](https://www.cninfo.com.cn/) — 上市公司公告与定期报告的法定披露平台。
+- [上海证券交易所](https://www.sse.com.cn/) — 主板与科创板，规则、公告与行情。
+- [深圳证券交易所](https://www.szse.cn/) — 主板与创业板，规则、公告与互动易。
+- [北京证券交易所](https://www.bse.cn/) — 创新型中小企业主阵地，上市与交易规则。
+- [中国证券登记结算公司](https://www.chinaclear.cn/) — 开户、登记、结算与投资者服务。
+- [中国证券业协会](https://www.sac.net.cn/) — 券商与从业人员信息查询、投资者保护。
+- [华泰证券](https://www.htsc.com.cn/) — 涨乐财富通，经纪与投顾服务。
+- [中信证券](https://www.citics.com/) — 头部券商，研究与机构业务。
+- [招商证券](https://www.cmschina.com/) — 经纪与财富管理。
+- [广发证券](https://www.gf.com.cn/) — 经纪、资管与研究。
+- [互动易](https://irm.cninfo.com.cn/) — 投资者与上市公司问答平台。
+- [中国上市公司协会](https://www.capco.org.cn/) — 上市公司自律组织与治理信息。
 
-- [Dify](https://dify.ai/) — 开源的低代码 Agent 与 RAG 平台，支持可视化工作流。
-- [RAGFlow](https://ragflow.io/) — 开源的 RAG 引擎，擅长复杂文档解析与检索。
-- [FastGPT](https://fastgpt.io/) — 轻量的知识库与 Agent 平台，部署简单、接口兼容 OpenAI。
-- [Haystack](https://haystack.deepset.ai/) — deepset 的 RAG 编排框架，支持检索、生成与评测。
-- [GraphRAG](https://github.com/microsoft/graphrag) — 微软的图谱增强检索方案，适合全局性问题的知识组织。
-- [R2R](https://github.com/SciPhi-AI/R2R) — 开源的 RAG 引擎与 API，支持多模态文档与 Agent 检索。
-- [Qdrant](https://github.com/qdrant/qdrant) — 开源向量数据库，支持过滤、混合检索与分布式部署。
-- [Milvus](https://github.com/milvus-io/milvus) — 云原生分布式向量数据库，适合十亿级向量检索。
-- [pgvector](https://github.com/pgvector/pgvector) — Postgres 的向量检索扩展，复用现有数据库栈即可上手。
-- [Unstructured](https://unstructured.io/) — 文档解析与切分工具，把 PDF、HTML 等转成结构化数据。
+## 期货与期权
 
-## 办公与通用 Agent
+商品与金融期货、ETF 期权的开户、行情与风控信息。
 
-日常工作 AI 产品与通用 Agent；设计工具仅在 AI 深度集成时收录，生成模型见图像生成分类。
+期货期权有杠杆与适当性要求，以下仅作信息索引，不构成开户或交易建议。
 
-- [NotebookLM](https://notebooklm.google.com/) — 基于资料的 AI 笔记与研究助手，可生成摘要、问答与音频概览。
-- [Notion AI](https://www.notion.com/product/ai) — Notion 内置的 AI 写作、检索与数据库助手。
-- [Gamma](https://gamma.app/) — 用提示词生成演示文稿、文档与网页，支持模板与品牌样式。
-- [Canva](https://www.canva.com/) — 在线设计平台，内置文生图、抠图与版式生成等 AI 能力。
-- [Manus](https://manus.im/) — 通用 Agent 产品，可分解任务并调用工具完成多步工作。
-- [Orkas](https://orkas.ai/?lang=zh) — 开源、本地优先的桌面 AI 工作台，可协调多个智能体，把项目资料整理成调研简报、文档等交付物。
-- [Genspark](https://www.genspark.ai/) — 通用 Agent 与搜索产品，可生成报告、幻灯片与网页。
-- [Granola](https://www.granola.ai/) — 面向会议的 AI 笔记工具，结合本地音频与手写笔记生成纪要。
-- [Otter](https://otter.ai/) — 会议转写与纪要工具，支持实时字幕与行动项提取。
-- [Microsoft 365 Copilot](https://www.microsoft.com/en-us/microsoft-365/copilot) — Office 应用与 Teams 中的 AI 助手，覆盖文档、邮件与会议。
-- [Google Workspace Gemini](https://workspace.google.com/solutions/ai/) — Gmail、Docs、Meet 等 Workspace 应用中的 Gemini 助手。
+- [上海期货交易所](https://www.shfe.com.cn/) — 金属、能源化工与黄金期货规则。
+- [大连商品交易所](https://www.dce.com.cn/) — 农产品、化工与铁矿石期货。
+- [郑州商品交易所](https://www.czce.com.cn/) — 农产品与化工品期货，PTA、白糖等。
+- [中国金融期货交易所](https://www.cffex.com.cn/) — 股指期货、国债期货与股指期权。
+- [中国期货业协会](https://www.cfachina.org/) — 期货从业人员与机构信息、投资者教育。
+- [上海国际能源交易中心](https://www.ine.cn/) — 原油、20 号胶等国际化品种。
+- [期货日报](https://www.qhrb.com.cn/) — 期货市场资讯与研究报告。
 
-## 学习资源
+## 黄金与另类
 
-系统学习大模型与 Agent 的课程、论文、博客与通讯，偏长期价值而非工具。
+积存金、实物金、黄金 ETF、REITs 与大宗商品入口。
 
-- [DeepLearning.AI](https://www.deeplearning.ai/) — 吴恩达团队的 AI 课程平台，覆盖 LLM、Agent 与工程实践。
-- [Hugging Face Learn](https://huggingface.co/learn) — Hugging Face 的免费课程与教程，覆盖 NLP、Agent 与模型部署。
-- [fast.ai](https://www.fast.ai/) — 面向实践者的免费深度学习课程，强调自顶向下学习。
-- [Karpathy Zero to Hero](https://karpathy.ai/zero-to-hero.html) — 从零实现语言模型的系列课程，适合理解 LLM 原理。
-- [arXiv cs.CL](https://arxiv.org/list/cs.CL/recent) — 计算语言学子分类的预印本列表，是追踪模型与 Agent 进展的最快来源。
-- [simonwillison.net](https://simonwillison.net/) — Simon Willison 的博客，LLM 应用与工具链的一手实践笔记，信噪比极高。
-- [Latent Space](https://www.latent.space/) — 面向 AI 工程师的播客与通讯，关注工程实践与产品落地。
+- [上海黄金交易所](https://www.sge.com.cn/) — 黄金、白银现货与延期交收，国内金价基准。
+- [中国黄金协会](https://www.cngold.org.cn/) — 黄金行业数据、政策与消费趋势。
+- [中国金币](https://www.chngc.net/) — 熊猫金币等法定贵金属纪念币官方渠道。
+- [世界黄金协会](https://www.gold.org/) — 全球黄金需求、央行购金与市场研究。
+- [上交所 REITs](https://www.sse.com.cn/reits/) — 公募 REITs 项目信息、公告与行情。
+- [深交所 REITs](https://reits.szse.cn/) — 公募 REITs 规则、项目与信息披露。
+- [生意社](https://www.100ppi.com/) — 大宗商品价格与行情数据。
 
-## 模型目录与榜单
+## 跨境与海外配置
 
-查询模型能力、价格与排名的评测基准与上游数据源，用来校准清单而非替代清单。
+QDII、港股通、跨境理财通等合规出海通道与汇率。
 
-- [LMArena](https://lmarena.ai/) — 基于人类对战投票的模型排名，偏主观体验。
-- [Artificial Analysis](https://artificialanalysis.ai/) — 对比模型质量、速度与价格，适合选型。
-- [models.dev](https://models.dev/) — 开源的模型与提供商元数据库，含上下文、价格与能力标记。
-- [Hugging Face Models](https://huggingface.co/models) — 开源模型仓库，可查权重、许可与下载量。
-- [Ollama Library](https://ollama.com/library) — 可直接 ollama run 的模型清单，适合本地试跑。
-- [OpenCompass](https://github.com/open-compass/OpenCompass) — 上海 AI Lab 的开源评测体系，覆盖语言与多模态基准。
-- [HELM](https://crfm.stanford.edu/helm/) — 斯坦福 CRFM 的全景式模型评测，强调透明与可复现。
-- [SWE-bench](https://www.swebench.com/) — 真实仓库 Issue 的编程评测，衡量 Agent 修 bug 能力。
+跨境投资涉及外汇额度与合规要求；境外券商需自行确认持牌资质与资金路径。
+
+- [香港交易所](https://www.hkex.com.hk/) — 港股行情、上市规则与互联互通信息。
+- [中银香港](https://www.bochk.com/) — 香港主流银行，跨境汇款与账户服务。
+- [汇丰香港](https://www.hsbc.com.hk/) — 香港账户、跨境理财与外汇服务。
+- [渣打香港](https://www.sc.com/hk/) — 香港银行服务与跨境理财。
+- [富途](https://www.futuhk.com/) — 境外持牌券商，港美股交易；需自行确认合规与外汇政策。
+- [老虎国际](https://www.itiger.com/) — 境外持牌券商，港美股与期权。
+- [盈透证券](https://www.interactivebrokers.com/) — 美国券商，全球市场与多币种账户。
+- [嘉信理财](https://www.schwab.com/) — 美国券商，ETF 与全球资产配置。
+- [香港证监会](https://www.sfc.hk/) — 香港证券监管，查持牌机构与警示名单。
+- [QDII 基金](https://fund.eastmoney.com/qdii/) — 通过公募 QDII 间接配置海外市场的基金列表。
+
+## 记账与规划
+
+手动与自动记账、预算、多账本与家庭财务规划方法。
+
+- [随手记](https://www.sui.com/) — 老牌个人记账 App，多账本、多人共享与资产负债表。
+- [钱迹](https://www.qianji.app/) — 无广告的轻量记账 App，支持多平台同步。
+- [鲨鱼记账](https://www.shayujizhang.com/) — 简洁记账 App，适合记录日常流水。
+- [MoneyWiz](https://www.moneywizapp.com/) — 跨平台记账，多币种与预算，买断或订阅。
+- [Beancount](https://beancount.github.io/) — 纯文本复式记账，程序员友好，开源。
+- [GnuCash](https://www.gnucash.org/) — 开源桌面记账，复式记账与报表。
+- [挖财](https://www.wacai.com/) — 记账与理财社区，适合家庭账本。
+- [YNAB](https://www.ynab.com/) — 零基预算方法论，英文产品，适合外币收入者。
+- [Firefly III](https://www.firefly-iii.org/) — 开源自托管记账，注重隐私与数据自主。
+
+## 工具与数据
+
+利率测算、行情数据接口、量化平台与开源回测框架。
+
+- [招商银行理财计算器](https://www.cmbchina.com/cfweb/calculator/) — 存款、贷款与理财收益测算，银行官方口径。
+- [安居客房贷计算器](https://www.anjuke.com/calculator/) — 商贷、公积金与组合贷月供测算。
+- [Tushare](https://tushare.pro/) — A 股行情、财务与宏观数据接口，Python 生态。
+- [AkShare](https://akshare.akfamily.xyz/) — 开源金融数据接口库，覆盖股票、基金、期货与宏观。
+- [聚宽 JoinQuant](https://www.joinquant.com/) — 量化研究平台，回测、因子与实盘接口。
+- [米筐 RiceQuant](https://www.ricequant.com/) — 量化投研与回测平台，面向机构与个人。
+- [MyQuant](https://www.myquant.cn/) — 掘金量化终端，支持多语言策略开发。
+- [vn.py](https://www.vnpy.com/) — 开源量化交易框架，对接期货与证券柜台。
+- [Backtrader](https://backtrader.com/) — Python 回测框架，文档与社区成熟。
+- [Qlib](https://github.com/microsoft/qlib) — 微软开源量化投研框架，因子与模型流水线。
+- [Wind](https://www.wind.com.cn/) — 机构级金融数据终端，覆盖股债汇商与宏观。
+- [同花顺 iFinD](https://www.51ifind.com/) — 机构数据终端，行情、财务与研报。
+- [东方财富 Choice](https://choice.eastmoney.com/) — 机构数据终端，行情与基本面数据。
+
+## 财经资讯
+
+财经媒体、快讯与深度报道，覆盖宏观、市场与产业。
+
+- [华尔街见闻](https://wallstreetcn.com/) — 全球市场快讯与深度，宏观与交易视角。
+- [财新](https://www.caixin.com/) — 财经深度报道与调查，付费墙较多。
+- [第一财经](https://www.yicai.com/) — 电视、网站与 App 一体的财经媒体。
+- [界面新闻](https://www.jiemian.com/) — 商业与财经报道，偏产业与公司。
+- [证券时报](https://www.stcn.com/) — 资本市场报道，政策与公司新闻。
+- [中国证券报](https://www.cs.com.cn/) — 证监会指定披露媒体，市场与监管新闻。
+- [上海证券报](https://www.cnstock.com/) — 资本市场报道与数据。
+- [21世纪经济报道](https://www.21jingji.com/) — 宏观、金融与产业调查报道。
+- [财联社](https://www.cls.cn/) — 7×24 快讯，盘面异动与政策速递。
+- [新浪财经](https://finance.sina.com.cn/) — 综合财经门户，行情、新闻与专栏。
+- [每日经济新闻](https://www.nbd.com.cn/) — 财经新闻与公司报道。
+- [经济观察网](https://www.eeo.com.cn/) — 宏观、公司与产业观察。
+
+## 研报与观点
+
+券商研报、买方观点与行业研究的获取渠道。
+
+- [慧博投研](https://www.hibor.com.cn/) — 券商研报聚合，按行业与公司检索。
+- [东方财富研报中心](https://data.eastmoney.com/report/) — 券商研报与评级数据，免费可查。
+- [中金公司](https://www.cicc.com/) — 头部投行研究，宏观与策略报告。
+- [中国银河证券](https://www.chinastock.com.cn/) — 券商研究，宏观、策略与行业报告。
+- [天风证券](https://www.tfzq.com/) — 卖方研究，产业与中小盘覆盖较深。
+- [格隆汇](https://www.gelonghui.com/) — 港股与海外市场研究、社区观点。
+- [发现报告](https://www.fxbaogao.com/) — 研报与行业报告聚合搜索。
+- [萝卜投研](https://robo.datayes.com/) — 数据驱动的投研工具，行业与公司对比。
+
+## 市场数据与监管
+
+宏观数据、监管统计与官方政策发布渠道。
+
+- [国家统计局](https://www.stats.gov.cn/) — GDP、CPI、PPI 与人口等宏观数据发布。
+- [国家数据](https://data.stats.gov.cn/) — 统计局数据库，按指标与时间查询。
+- [中国人民银行](https://www.pbc.gov.cn/) — 货币政策、社融、利率与金融统计数据。
+- [中国证监会](https://www.csrc.gov.cn/) — 资本市场政策、监管处罚与统计。
+- [国家金融监督管理总局](https://www.nfra.gov.cn/) — 银行保险监管政策、处罚与消费者保护。
+- [国家发展和改革委员会](https://www.ndrc.gov.cn/) — 宏观政策、价格与投资数据。
+
+## 学习与社区
+
+系统课程、书单、投资者教育与高质量社区。
+
+- [中国投资者网](https://www.investor.org.cn/) — 证监会投资者教育基地，知识与维权指引。
+- [上交所投资者教育](https://edu.sse.com.cn/) — 科创板、期权与基金课程。
+- [深交所投资者教育](https://investor.szse.cn/) — 创业板、ETF 与风险教育内容。
+- [中国大学MOOC](https://www.icourse163.org/) — 高校金融与经济学课程，免费旁听。
+- [学堂在线](https://www.xuetangx.com/) — 清华等高校课程，含金融与经济学。
+- [简七](https://www.jane7.com/) — 理财科普与课程，面向新手。
+- [Coursera](https://www.coursera.org/) — 海外高校金融课程，部分免费。
+- [中国证券投资者保护基金](https://www.sipf.com.cn/) — 投资者保护与损失补偿制度说明。
+
+## 反诈与账户安全
+
+反诈工具、账户安全设置与常见骗局识别。
+
+凡是要求转账到安全账户、共享屏幕或提供验证码的，先挂断再核实；96110 是全国反诈预警专线。
+
+- [公安部](https://www.mps.gov.cn/) — 国家反诈中心 App 与反诈预警信息。
+- [中国互联网金融协会](https://www.nifa.org.cn/) — 行业自律、风险提示与举报入口。
+- [中国支付清算协会](https://www.pcac.org.cn/) — 支付行业自律，风险提示与举报渠道。
+- [12321 网络不良信息举报](https://www.12321.cn/) — 垃圾短信、诈骗电话与不良网站举报。
+- [中央网信办](https://www.cac.gov.cn/) — 网络与数据安全政策、举报与治理动态。
+- [中国互联网联合辟谣平台](https://www.piyao.org.cn/) — 辟谣信息查询，识别金融谣言。
+
+## 投诉与维权
+
+金融消费投诉、调解、诉讼与法律援助渠道。
+
+银行保险投诉 12378、证券期货 12386、支付结算 12363；先向机构投诉，再走监管、调解与司法渠道。
+
+- [中国裁判文书网](https://wenshu.court.gov.cn/) — 司法判决公开，查金融纠纷判例。
+- [人民法院在线服务](https://ssfw.court.gov.cn/) — 在线立案、调解与诉讼服务。
+- [12348 公共法律服务](https://www.12348.gov.cn/) — 法律咨询、援助与调解指引。
+- [全国12315平台](https://www.12315.cn/) — 消费投诉与举报，覆盖金融消费纠纷。
+- [黑猫投诉](https://tousu.sina.com.cn/) — 第三方投诉平台，可公开施压与追踪处理。
+- [中国消费者协会](https://www.cca.org.cn/) — 消费维权政策、比较试验与投诉指引。
 
 ## 贡献
 
-发现遗漏或失效的工具，欢迎提交 PR。请按分类收录，每个工具附一句话说明它解决什么问题。提交前运行 `npm run format` 统一格式。
+发现遗漏或失效的入口，欢迎提交 PR。请按分类收录，每个条目附一句话说明用途；金融产品优先给官方或持牌机构链接。提交前运行 `npm run format` 统一格式。
 
 编辑 `data/sections/` 下的 JSON 文件后运行 `npm run build` 重新生成 README，不要直接修改本文件。
 

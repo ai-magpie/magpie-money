@@ -1,0 +1,52 @@
+{
+  "id": "payments",
+  "title": "支付与钱包",
+  "description": "支付宝、微信支付、云闪付、数字人民币与商户收款工具。",
+  "items": [
+    {
+      "name": "支付宝",
+      "url": "https://www.alipay.com/",
+      "description": "国民级支付与生活服务平台，账单、缴费、理财与信用服务入口。"
+    },
+    {
+      "name": "微信支付",
+      "url": "https://pay.weixin.qq.com/",
+      "description": "微信内的支付能力与商户接入，个人可在微信「服务」中使用。"
+    },
+    {
+      "name": "云闪付",
+      "url": "https://www.95516.com/",
+      "description": "中国银联官方 App，跨行账户管理、信用卡还款与公共交通。"
+    },
+    {
+      "name": "数字人民币",
+      "url": "https://www.pbcdci.cn/",
+      "description": "央行数字货币研究所，数字人民币 App 与试点信息公开。"
+    },
+    {
+      "name": "中国银联",
+      "url": "https://cn.unionpay.com/",
+      "description": "银行卡组织，境内外受理网络、用卡优惠与安全提示。"
+    },
+    {
+      "name": "财付通",
+      "url": "https://www.tenpay.com/",
+      "description": "微信支付背后的持牌支付机构，商户与开发者服务入口。"
+    },
+    {
+      "name": "京东支付",
+      "url": "https://pay.jd.com/",
+      "description": "京东生态支付，绑卡、白条还款与收银台接入。"
+    },
+    {
+      "name": "收钱吧",
+      "url": "https://www.shouqianba.com/",
+      "description": "面向小微商户的聚合收款工具，支持多种扫码方式。"
+    },
+    {
+      "name": "拉卡拉",
+      "url": "https://www.lakala.com/",
+      "description": "持牌第三方支付，POS 收单与商户经营工具。"
+    }
+  ]
+}

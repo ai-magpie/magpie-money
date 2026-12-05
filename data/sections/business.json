@@ -1,0 +1,42 @@
+{
+  "id": "business",
+  "title": "经营与财税",
+  "description": "个体工商户与小微企业的开票、记账、年报工具。",
+  "items": [
+    {
+      "name": "金蝶精斗云",
+      "url": "https://www.jdy.com/",
+      "description": "小微企业云记账、进销存与报表。"
+    },
+    {
+      "name": "用友畅捷通",
+      "url": "https://www.chanjet.com/",
+      "description": "小微财务软件与代账工具，好会计等产品。"
+    },
+    {
+      "name": "诺诺发票",
+      "url": "https://www.nuonuo.com/",
+      "description": "电子发票开具、查验与报销管理。"
+    },
+    {
+      "name": "百望云",
+      "url": "https://www.baiwang.com/",
+      "description": "电子发票与财税数字化服务。"
+    },
+    {
+      "name": "航天信息",
+      "url": "https://www.aisino.com/",
+      "description": "税控服务商，开票软件与服务机构查询。"
+    },
+    {
+      "name": "国家企业信用信息公示系统",
+      "url": "https://www.gsxt.gov.cn/",
+      "description": "企业年报、工商登记与经营异常信息。"
+    },
+    {
+      "name": "慧算账",
+      "url": "https://www.huisuanzhang.com/",
+      "description": "互联网代理记账与工商注册服务。"
+    }
+  ]
+}

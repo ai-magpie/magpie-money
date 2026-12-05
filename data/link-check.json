@@ -1,25 +1,21 @@
 {
-  "comment": "最近复核于 2026-11-29：403 反爬策略可能随站点调整，巡检时若某域名恢复可访问，结果会按 ok 计并无需移除条目。",
+  "comment": "巡检时若某域名恢复可访问，结果会按 ok 计并无需移除条目；这里只记录对自动化请求返回 4xx/5xx 的站点。",
   "knownRestricted": [
     {
-      "host": "platform.openai.com",
-      "reason": "文档站对自动化请求返回 403"
+      "host": "www.creditchina.gov.cn",
+      "reason": "反爬返回 412"
     },
     {
-      "host": "www.midjourney.com",
-      "reason": "反爬返回 403"
+      "host": "www.czce.com.cn",
+      "reason": "反爬返回 412"
     },
     {
-      "host": "www.canva.com",
-      "reason": "反爬返回 403"
+      "host": "www.gsxt.gov.cn",
+      "reason": "CDN 对自动化请求返回 521"
     },
     {
-      "host": "www.genspark.ai",
-      "reason": "反爬返回 403"
-    },
-    {
-      "host": "www.adobe.com",
-      "reason": "部分页面反爬返回 403"
+      "host": "www.mps.gov.cn",
+      "reason": "CDN 对自动化请求返回 521"
     }
   ]
 }

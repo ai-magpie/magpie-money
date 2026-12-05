@@ -1,0 +1,42 @@
+{
+  "id": "tax",
+  "title": "税务与发票",
+  "description": "个税申报、专项附加扣除与发票查验的官方入口。",
+  "items": [
+    {
+      "name": "国家税务总局",
+      "url": "https://www.chinatax.gov.cn/",
+      "description": "税收政策、办税指南与 12366 入口。"
+    },
+    {
+      "name": "个人所得税专题",
+      "url": "https://www.chinatax.gov.cn/chinatax/n810219/n810744/index.html",
+      "description": "个税改革、年度汇算与专项附加扣除政策。"
+    },
+    {
+      "name": "12366 纳税服务平台",
+      "url": "https://12366.chinatax.gov.cn/",
+      "description": "在线咨询、办税指引与热点问题。"
+    },
+    {
+      "name": "发票查验平台",
+      "url": "https://inv-veri.chinatax.gov.cn/",
+      "description": "增值税发票真伪查验，报销前先查。"
+    },
+    {
+      "name": "税收法规库",
+      "url": "https://fgk.chinatax.gov.cn/",
+      "description": "税收法规全文检索，查条款原文。"
+    },
+    {
+      "name": "中国税务报",
+      "url": "https://www.ctaxnews.net.cn/",
+      "description": "财税新闻与政策解读。"
+    },
+    {
+      "name": "中国注册税务师协会",
+      "url": "https://www.cctaa.cn/",
+      "description": "税务师行业信息与涉税服务规范。"
+    }
+  ]
+}

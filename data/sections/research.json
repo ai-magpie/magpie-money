@@ -1,0 +1,47 @@
+{
+  "id": "research",
+  "title": "研报与观点",
+  "description": "券商研报、买方观点与行业研究的获取渠道。",
+  "items": [
+    {
+      "name": "慧博投研",
+      "url": "https://www.hibor.com.cn/",
+      "description": "券商研报聚合，按行业与公司检索。"
+    },
+    {
+      "name": "东方财富研报中心",
+      "url": "https://data.eastmoney.com/report/",
+      "description": "券商研报与评级数据，免费可查。"
+    },
+    {
+      "name": "中金公司",
+      "url": "https://www.cicc.com/",
+      "description": "头部投行研究，宏观与策略报告。"
+    },
+    {
+      "name": "中国银河证券",
+      "url": "https://www.chinastock.com.cn/",
+      "description": "券商研究，宏观、策略与行业报告。"
+    },
+    {
+      "name": "天风证券",
+      "url": "https://www.tfzq.com/",
+      "description": "卖方研究，产业与中小盘覆盖较深。"
+    },
+    {
+      "name": "格隆汇",
+      "url": "https://www.gelonghui.com/",
+      "description": "港股与海外市场研究、社区观点。"
+    },
+    {
+      "name": "发现报告",
+      "url": "https://www.fxbaogao.com/",
+      "description": "研报与行业报告聚合搜索。"
+    },
+    {
+      "name": "萝卜投研",
+      "url": "https://robo.datayes.com/",
+      "description": "数据驱动的投研工具，行业与公司对比。"
+    }
+  ]
+}

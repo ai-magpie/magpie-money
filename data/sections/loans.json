@@ -1,0 +1,42 @@
+{
+  "id": "loans",
+  "title": "房贷与贷款",
+  "description": "房贷计算、LPR、公积金贷款与消费贷利率参考。",
+  "items": [
+    {
+      "name": "贷款市场报价利率（LPR）",
+      "url": "https://www.chinamoney.com.cn/chinese/bkccpr/",
+      "description": "每月 20 日发布的 LPR，房贷与经营贷的定价基准。"
+    },
+    {
+      "name": "链家",
+      "url": "https://www.lianjia.com/",
+      "description": "二手房交易平台，内置房贷计算器与税费估算。"
+    },
+    {
+      "name": "贝壳找房",
+      "url": "https://www.ke.com/",
+      "description": "房产交易平台，房贷计算与利率行情参考。"
+    },
+    {
+      "name": "房天下",
+      "url": "https://www.fang.com/",
+      "description": "房产门户，房贷计算器与购房政策资讯。"
+    },
+    {
+      "name": "安居客",
+      "url": "https://www.anjuke.com/",
+      "description": "房源与房贷计算工具，看房前先估算月供。"
+    },
+    {
+      "name": "中国银行业协会",
+      "url": "https://www.china-cba.net/",
+      "description": "银行业自律组织，贷款与信用卡业务规范。"
+    },
+    {
+      "name": "平安银行贷款",
+      "url": "https://bank.pingan.com/",
+      "description": "平安银行个人贷款与理财入口，新一贷等产品。"
+    }
+  ]
+}

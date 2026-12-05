@@ -1,0 +1,47 @@
+{
+  "id": "cards",
+  "title": "信用卡与消费信贷",
+  "description": "各行信用卡、账单分期与持牌消费金融产品。",
+  "items": [
+    {
+      "name": "招商银行信用卡",
+      "url": "https://cc.cmbchina.com/",
+      "description": "掌上生活 App，账单、分期、积分与餐饮优惠。"
+    },
+    {
+      "name": "中信银行信用卡",
+      "url": "https://creditcard.ecitic.com/",
+      "description": "中信信用卡官方，权益、分期与积分商城。"
+    },
+    {
+      "name": "广发银行信用卡",
+      "url": "https://card.cgbchina.com.cn/",
+      "description": "广发信用卡官方，活动、积分与分期服务。"
+    },
+    {
+      "name": "平安银行信用卡",
+      "url": "https://creditcard.pingan.com/",
+      "description": "平安信用卡官方，与平安口袋银行 App 打通。"
+    },
+    {
+      "name": "交通银行信用卡",
+      "url": "https://creditcard.bankcomm.com/",
+      "description": "交行信用卡官方，最红星期五等活动入口。"
+    },
+    {
+      "name": "招联金融",
+      "url": "https://www.mucfc.com/",
+      "description": "招行与联通合资的持牌消费金融，信用付与现金分期。"
+    },
+    {
+      "name": "马上消费金融",
+      "url": "https://www.msxf.com/",
+      "description": "持牌消费金融公司，安逸花等产品，注意综合年化利率。"
+    },
+    {
+      "name": "京东白条",
+      "url": "https://baitiao.jd.com/",
+      "description": "京东生态的信用支付，先消费后还款，支持分期。"
+    }
+  ]
+}

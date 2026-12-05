@@ -1,0 +1,42 @@
+{
+  "id": "fx",
+  "title": "外汇与跨境汇款",
+  "description": "换汇、跨境汇款、境外用卡与汇率牌价的官方入口。",
+  "items": [
+    {
+      "name": "国家外汇管理局",
+      "url": "https://www.safe.gov.cn/",
+      "description": "购汇额度、跨境资金流动与个人外汇业务政策。"
+    },
+    {
+      "name": "中国货币网",
+      "url": "https://www.chinamoney.com.cn/",
+      "description": "人民币汇率中间价、LPR 与银行间市场行情。"
+    },
+    {
+      "name": "中国银行外汇牌价",
+      "url": "https://www.boc.cn/sourcedb/whpj/",
+      "description": "各币种现汇现钞买卖价，换汇前先看这里。"
+    },
+    {
+      "name": "银联国际",
+      "url": "https://www.unionpayintl.com/",
+      "description": "境外用卡受理网络、汇率与跨境用卡服务。"
+    },
+    {
+      "name": "Visa",
+      "url": "https://www.visa.cn/",
+      "description": "境外支付网络，境外消费、取现与汇率参考。"
+    },
+    {
+      "name": "万事达卡",
+      "url": "https://www.mastercard.com.cn/",
+      "description": "境外支付网络，与 Visa 并列为境外用卡主通道。"
+    },
+    {
+      "name": "XE 汇率",
+      "url": "https://www.xe.com/",
+      "description": "多币种实时汇率换算参考，适合出行与跨境购物前估算。"
+    }
+  ]
+}

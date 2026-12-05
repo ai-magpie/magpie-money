@@ -1,42 +1,47 @@
 {
   "id": "learning",
-  "title": "学习资源",
-  "description": "系统学习大模型与 Agent 的课程、论文、博客与通讯，偏长期价值而非工具。",
+  "title": "学习与社区",
+  "description": "系统课程、书单、投资者教育与高质量社区。",
   "items": [
     {
-      "name": "DeepLearning.AI",
-      "url": "https://www.deeplearning.ai/",
-      "description": "吴恩达团队的 AI 课程平台，覆盖 LLM、Agent 与工程实践。"
+      "name": "中国投资者网",
+      "url": "https://www.investor.org.cn/",
+      "description": "证监会投资者教育基地，知识与维权指引。"
     },
     {
-      "name": "Hugging Face Learn",
-      "url": "https://huggingface.co/learn",
-      "description": "Hugging Face 的免费课程与教程，覆盖 NLP、Agent 与模型部署。"
+      "name": "上交所投资者教育",
+      "url": "https://edu.sse.com.cn/",
+      "description": "科创板、期权与基金课程。"
     },
     {
-      "name": "fast.ai",
-      "url": "https://www.fast.ai/",
-      "description": "面向实践者的免费深度学习课程，强调自顶向下学习。"
+      "name": "深交所投资者教育",
+      "url": "https://investor.szse.cn/",
+      "description": "创业板、ETF 与风险教育内容。"
     },
     {
-      "name": "Karpathy Zero to Hero",
-      "url": "https://karpathy.ai/zero-to-hero.html",
-      "description": "从零实现语言模型的系列课程，适合理解 LLM 原理。"
+      "name": "中国大学MOOC",
+      "url": "https://www.icourse163.org/",
+      "description": "高校金融与经济学课程，免费旁听。"
     },
     {
-      "name": "arXiv cs.CL",
-      "url": "https://arxiv.org/list/cs.CL/recent",
-      "description": "计算语言学子分类的预印本列表，是追踪模型与 Agent 进展的最快来源。"
+      "name": "学堂在线",
+      "url": "https://www.xuetangx.com/",
+      "description": "清华等高校课程，含金融与经济学。"
     },
     {
-      "name": "simonwillison.net",
-      "url": "https://simonwillison.net/",
-      "description": "Simon Willison 的博客，LLM 应用与工具链的一手实践笔记，信噪比极高。"
+      "name": "简七",
+      "url": "https://www.jane7.com/",
+      "description": "理财科普与课程，面向新手。"
     },
     {
-      "name": "Latent Space",
-      "url": "https://www.latent.space/",
-      "description": "面向 AI 工程师的播客与通讯，关注工程实践与产品落地。"
+      "name": "Coursera",
+      "url": "https://www.coursera.org/",
+      "description": "海外高校金融课程，部分免费。"
+    },
+    {
+      "name": "中国证券投资者保护基金",
+      "url": "https://www.sipf.com.cn/",
+      "description": "投资者保护与损失补偿制度说明。"
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "id": "cross-border",
+  "title": "跨境与海外配置",
+  "description": "QDII、港股通、跨境理财通等合规出海通道与汇率。",
+  "intro": "跨境投资涉及外汇额度与合规要求；境外券商需自行确认持牌资质与资金路径。",
+  "items": [
+    {
+      "name": "香港交易所",
+      "url": "https://www.hkex.com.hk/",
+      "description": "港股行情、上市规则与互联互通信息。"
+    },
+    {
+      "name": "中银香港",
+      "url": "https://www.bochk.com/",
+      "description": "香港主流银行，跨境汇款与账户服务。"
+    },
+    {
+      "name": "汇丰香港",
+      "url": "https://www.hsbc.com.hk/",
+      "description": "香港账户、跨境理财与外汇服务。"
+    },
+    {
+      "name": "渣打香港",
+      "url": "https://www.sc.com/hk/",
+      "description": "香港银行服务与跨境理财。"
+    },
+    {
+      "name": "富途",
+      "url": "https://www.futuhk.com/",
+      "description": "境外持牌券商，港美股交易；需自行确认合规与外汇政策。"
+    },
+    {
+      "name": "老虎国际",
+      "url": "https://www.itiger.com/",
+      "description": "境外持牌券商，港美股与期权。"
+    },
+    {
+      "name": "盈透证券",
+      "url": "https://www.interactivebrokers.com/",
+      "description": "美国券商，全球市场与多币种账户。"
+    },
+    {
+      "name": "嘉信理财",
+      "url": "https://www.schwab.com/",
+      "description": "美国券商，ETF 与全球资产配置。"
+    },
+    {
+      "name": "香港证监会",
+      "url": "https://www.sfc.hk/",
+      "description": "香港证券监管，查持牌机构与警示名单。"
+    },
+    {
+      "name": "QDII 基金",
+      "url": "https://fund.eastmoney.com/qdii/",
+      "description": "通过公募 QDII 间接配置海外市场的基金列表。"
+    }
+  ]
+}

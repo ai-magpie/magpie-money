@@ -1,0 +1,43 @@
+{
+  "id": "derivatives",
+  "title": "期货与期权",
+  "description": "商品与金融期货、ETF 期权的开户、行情与风控信息。",
+  "intro": "期货期权有杠杆与适当性要求，以下仅作信息索引，不构成开户或交易建议。",
+  "items": [
+    {
+      "name": "上海期货交易所",
+      "url": "https://www.shfe.com.cn/",
+      "description": "金属、能源化工与黄金期货规则。"
+    },
+    {
+      "name": "大连商品交易所",
+      "url": "https://www.dce.com.cn/",
+      "description": "农产品、化工与铁矿石期货。"
+    },
+    {
+      "name": "郑州商品交易所",
+      "url": "https://www.czce.com.cn/",
+      "description": "农产品与化工品期货，PTA、白糖等。"
+    },
+    {
+      "name": "中国金融期货交易所",
+      "url": "https://www.cffex.com.cn/",
+      "description": "股指期货、国债期货与股指期权。"
+    },
+    {
+      "name": "中国期货业协会",
+      "url": "https://www.cfachina.org/",
+      "description": "期货从业人员与机构信息、投资者教育。"
+    },
+    {
+      "name": "上海国际能源交易中心",
+      "url": "https://www.ine.cn/",
+      "description": "原油、20 号胶等国际化品种。"
+    },
+    {
+      "name": "期货日报",
+      "url": "https://www.qhrb.com.cn/",
+      "description": "期货市场资讯与研究报告。"
+    }
+  ]
+}

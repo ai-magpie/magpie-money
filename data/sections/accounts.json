@@ -1,0 +1,57 @@
+{
+  "id": "accounts",
+  "title": "银行与账户",
+  "description": "开户、账户管理与存款利率查询；银行 App 与民营银行入口。",
+  "items": [
+    {
+      "name": "招商银行",
+      "url": "https://www.cmbchina.com/",
+      "description": "股份制银行，App 体验与财富管理功能较完整，代销基金、保险与理财。"
+    },
+    {
+      "name": "中国工商银行",
+      "url": "https://www.icbc.com.cn/",
+      "description": "网点与 ATM 最多的大型国有银行，适合工资卡与日常结算。"
+    },
+    {
+      "name": "中国建设银行",
+      "url": "https://www.ccb.com/",
+      "description": "国有大行，手机银行与房贷、公积金业务常用。"
+    },
+    {
+      "name": "中国银行",
+      "url": "https://www.boc.cn/",
+      "description": "外汇与跨境业务见长，换汇、跨境汇款与外币账户常用。"
+    },
+    {
+      "name": "中国农业银行",
+      "url": "https://www.abchina.com/",
+      "description": "县域网点覆盖广，乡镇与农村地区存取方便。"
+    },
+    {
+      "name": "交通银行",
+      "url": "https://www.bankcomm.com/",
+      "description": "国有大行，信用卡与代发工资业务常见。"
+    },
+    {
+      "name": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/",
+      "description": "网点下沉到县乡，农村与老年用户覆盖好。"
+    },
+    {
+      "name": "中信银行",
+      "url": "https://www.citicbank.com/",
+      "description": "股份制银行，信用卡与对公业务较活跃。"
+    },
+    {
+      "name": "微众银行",
+      "url": "https://www.webank.com/",
+      "description": "互联网银行，微粒贷、活期+等产品入口，无实体网点。"
+    },
+    {
+      "name": "网商银行",
+      "url": "https://www.mybank.cn/",
+      "description": "蚂蚁旗下互联网银行，小微经营者与个体户常用。"
+    }
+  ]
+}
